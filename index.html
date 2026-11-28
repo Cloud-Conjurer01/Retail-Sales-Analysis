@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Retail Sales Analysis Dashboard</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f7fb;
+      color: #263238;
+      line-height: 1.5;
+    }
+    header {
+      background: #2457a6;
+      color: white;
+      padding: 24px 7%;
+    }
+    header h1 { font-size: 27px; margin-bottom: 4px; }
+    header p { color: #e1eaff; font-size: 14px; }
+    main { width: min(1100px, 90%); margin: 28px auto 45px; }
+    .section-title { font-size: 20px; margin: 25px 0 14px; color: #203b63; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(30, 60, 90, .07);
+      border-left: 4px solid #3976d3;
+    }
+    .card p { color: #687789; font-size: 14px; margin-bottom: 8px; }
+    .card h2 { font-size: 26px; color: #2457a6; }
+    .charts {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+    .chart-card {
+      background: white;
+      padding: 16px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(30, 60, 90, .07);
+    }
+    .chart-card h3 { font-size: 16px; margin-bottom: 12px; color: #344b68; }
+    .chart-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 5px;
+    }
+    .about {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      margin-top: 22px;
+      box-shadow: 0 2px 10px rgba(30, 60, 90, .07);
+    }
+    .about p { color: #596879; font-size: 14px; }
+    footer { text-align: center; color: #7b8794; font-size: 13px; padding: 20px; }
+    @media (max-width: 700px) {
+      .cards, .charts { grid-template-columns: 1fr; }
+      header h1 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Retail Sales Analysis Dashboard</h1>
+    <p>A simple overview of sales performance and business insights</p>
+  </header>
+
+  <main>
+    <h2 class="section-title">Sales Overview</h2>
+    <section class="cards">
+      <div class="card">
+        <p>Total Revenue</p>
+        <h2>₹1,28,980</h2>
+      </div>
+      <div class="card">
+        <p>Total Orders</p>
+        <h2>30</h2>
+      </div>
+      <div class="card">
+        <p>Average Order Value</p>
+        <h2>₹4,299.33</h2>
+      </div>
+    </section>
+
+    <h2 class="section-title">Sales Analysis</h2>
+    <section class="charts">
+      <div class="chart-card">
+        <h3>Category-wise Revenue</h3>
+        <img src="project_outputs/category_revenue.png" alt="Category-wise revenue chart">
+      </div>
+      <div class="chart-card">
+        <h3>Best-selling Products</h3>
+        <img src="project_outputs/best_selling_products.png" alt="Best-selling products chart">
+      </div>
+      <div class="chart-card">
+        <h3>Monthly Revenue</h3>
+        <img src="project_outputs/monthly_revenue.png" alt="Monthly revenue chart">
+      </div>
+      <div class="chart-card">
+        <h3>Top Customers</h3>
+        <img src="project_outputs/top_customers.png" alt="Top customers chart">
+      </div>
+    </section>
+
+    <section class="about">
+      <h2 class="section-title" style="margin-top:0">About This Project</h2>
+      <p>
+        This project uses MySQL to store retail sales data and Python to analyse it.
+        SQL queries are used to calculate sales metrics, while Pandas, Matplotlib
+        and Seaborn help organise and visualize the results.
+      </p>
+    </section>
+  </main>
+
+  <footer>Retail Sales Analysis System | Python • MySQL • SQL</footer>
+</body>
+</html>
